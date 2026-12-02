@@ -22,7 +22,7 @@ You play a DJ on stage and switch between tracks while the room reacts. The ligh
 ## Credits
 Music (in the demo video):
 - Charlotte de Witte, "No Division"
-- ARTBAT, "Flight Machine"
+- ARTBAT, "Fight Machine"
 
 All music belongs to its respective artists and is used here for demonstration only.
 
